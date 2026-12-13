@@ -1,0 +1,9 @@
+{
+    "name": "autoprestige/concession-auto",
+    "description": "Application PHP MVC de gestion d'une concession automobile.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "phpmailer/phpmailer": "^7.5"
+    }
+}
